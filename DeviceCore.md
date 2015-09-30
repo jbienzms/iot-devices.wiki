@@ -1,1 +1,0 @@
-# Microsoft.IoT.DeviceCore
